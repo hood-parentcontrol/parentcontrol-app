@@ -1,0 +1,16 @@
+# Signing key and passwords — NEVER commit these.
+*.keystore
+*.jks
+.release-pw
+release-key-info.txt
+# Sync server databases.
+*.db
+sync.db
+
+
+
+
+
+
+
+
