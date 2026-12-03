@@ -1,0 +1,139 @@
+[
+    {
+        "elementDescriptors": [
+            {
+                "text": "دخول كأب"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 2000,
+        "eventType": "WAIT"
+    },
+    {
+        "eventType": "TAKE_SCREENSHOT",
+        "screenshotName": "01-home"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "الرسائل"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 1500,
+        "eventType": "WAIT"
+    },
+    {
+        "eventType": "TAKE_SCREENSHOT",
+        "screenshotName": "02-messages-history"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "الرئيسية"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 1500,
+        "eventType": "WAIT"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "أقسام سريعة"
+            }
+        ],
+        "eventType": "VIEW_SWIPED",
+        "optional": true,
+        "swipeDirection": "Up"
+    },
+    {
+        "delayTime": 1000,
+        "eventType": "WAIT"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "textRegex": "تتبع المواقع والبحث ويوتيوب.*"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 1500,
+        "eventType": "WAIT"
+    },
+    {
+        "eventType": "TAKE_SCREENSHOT",
+        "screenshotName": "03-track-websites-search-youtube"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "‹ رجوع"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 1000,
+        "eventType": "WAIT"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "الإعدادات"
+            }
+        ],
+        "eventType": "VIEW_CLICKED"
+    },
+    {
+        "delayTime": 1500,
+        "eventType": "WAIT"
+    },
+    {
+        "eventType": "TAKE_SCREENSHOT",
+        "screenshotName": "04-settings-top"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "الإعدادات"
+            }
+        ],
+        "eventType": "VIEW_SWIPED",
+        "optional": true,
+        "swipeDirection": "Up"
+    },
+    {
+        "delayTime": 1000,
+        "eventType": "WAIT"
+    },
+    {
+        "elementDescriptors": [
+            {
+                "text": "الإعدادات"
+            }
+        ],
+        "eventType": "VIEW_SWIPED",
+        "optional": true,
+        "swipeDirection": "Up"
+    },
+    {
+        "delayTime": 1000,
+        "eventType": "WAIT"
+    },
+    {
+        "eventType": "TAKE_SCREENSHOT",
+        "screenshotName": "05-settings-sync-status"
+    },
+    {
+        "eventType": "TERMINATE_CRAWL"
+    }
+]
